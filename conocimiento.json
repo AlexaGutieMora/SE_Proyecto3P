@@ -1,0 +1,115 @@
+{
+  "configuracion": {
+    "titulo": "SISTEMA EXPERTO PARA SOSPECHA DE EMBARAZO",
+    "advertencia": "ESTE SOFTWARE ES UNA SIMULACIÓN. NO SUSTITUYE EL DIAGNÓSTICO DE UN MÉDICO."
+  },
+  "preguntas": [
+    {
+      "id": "p01",
+      "texto": "¿Ha notado un retraso significativo en su periodo menstrual?",
+      "opciones": ["si", "no"],
+      "peso_si": 20
+    },
+    {
+      "id": "p02",
+      "texto": "¿Se ha realizado una prueba de embarazo casera con resultado positivo?",
+      "opciones": ["si", "no"],
+      "peso_si": 50
+    },
+    {
+      "id": "p03",
+      "texto": "¿Ha mantenido relaciones sexuales sin protección en su última ventana fértil?",
+      "opciones": ["si", "no"],
+      "peso_si": 15
+    },
+    {
+      "id": "p04",
+      "texto": "¿Siente sensibilidad, hinchazón o dolor en los senos fuera de lo normal?",
+      "opciones": ["si", "no"],
+      "peso_si": 5
+    },
+    {
+      "id": "p05",
+      "texto": "¿Ha experimentado náuseas o vómitos (especialmente por la mañana)?",
+      "opciones": ["si", "no"],
+      "peso_si": 8
+    },
+    {
+      "id": "p06",
+      "texto": "¿Siente una fatiga o cansancio extremo sin razón aparente?",
+      "opciones": ["si", "no"],
+      "peso_si": 4
+    },
+    {
+      "id": "p07",
+      "texto": "¿Ha notado un ligero sangrado o manchado (color rosado/marrón) fuera de su periodo?",
+      "opciones": ["si", "no"],
+      "peso_si": 5
+    },
+    {
+      "id": "p08",
+      "texto": "¿Tiene necesidad de orinar con mucha más frecuencia de lo habitual?",
+      "opciones": ["si", "no"],
+      "peso_si": 3
+    },
+    {
+      "id": "p09",
+      "texto": "¿Ha notado oscurecimiento en la zona alrededor del pezón?",
+      "opciones": ["si", "no"],
+      "peso_si": 4
+    },
+    {
+      "id": "p10",
+      "texto": "¿Siente asco repentino a olores fuertes o comidas que antes le gustaban?",
+      "opciones": ["si", "no"],
+      "peso_si": 3
+    },
+    {
+      "id": "p11",
+      "texto": "¿Tiene cambios de humor bruscos o irritabilidad inusual?",
+      "opciones": ["si", "no"],
+      "peso_si": 2
+    },
+    {
+      "id": "p12",
+      "texto": "¿Siente hinchazón abdominal o sensación de gases constante?",
+      "opciones": ["si", "no"],
+      "peso_si": 2
+    },
+    {
+      "id": "p13",
+      "texto": "¿Ha tenido dolores de cabeza frecuentes recientemente?",
+      "opciones": ["si", "no"],
+      "peso_si": 1
+    },
+    {
+      "id": "p14",
+      "texto": "¿Tiene dolor en la espalda baja (zona lumbar)?",
+      "opciones": ["si", "no"],
+      "peso_si": 1
+    },
+    {
+      "id": "p15",
+      "texto": "¿Utiliza algún método anticonceptivo hormonal rigurosamente?",
+      "opciones": ["si", "no"],
+      "peso_si": -10
+    }
+  ],
+  "inferencias": {
+    "rango_muy_probable": {
+      "min": 40,
+      "mensaje": "MUY PROBABLE. Sus síntomas y factores de riesgo coinciden fuertemente con un embarazo.",
+      "accion": "ACUDA A UN MÉDICO INMEDIATAMENTE para realizar una prueba de sangre (hCG) y comenzar el control prenatal."
+    },
+    "rango_probable": {
+      "min": 20,
+      "mensaje": "PROBABLE. Presenta varios síntomas característicos del primer trimestre.",
+      "accion": "Se recomienda realizar una prueba de embarazo casera o de laboratorio en los próximos días."
+    },
+    "rango_poco_probable": {
+      "min": 0,
+      "mensaje": "POCO PROBABLE. Sus síntomas podrían deberse a estrés, desajustes hormonales u otras causas.",
+      "accion": "Monitoree sus síntomas. Si la falta de periodo persiste, consulte a su ginecólogo."
+    }
+  }
+}
